@@ -15,6 +15,7 @@ The current project supports:
 
 - Direct primitives: home, grip, release, and six Cartesian step directions
 - A trained ACT `sort_pills` policy through `lerobot-rollout`
+- A SmolVLA pill-sorting policy, fine-tuned on 107 demonstrations
 - An ACT `handover_pill` policy for green or black pill requests
 - A calendar-driven medication schedule that auto-runs the matching pill skill at each event's time
 - Intel RealSense or V4L2 webcam streaming
