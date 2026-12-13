@@ -1,5 +1,9 @@
 # NurseArm
 
+<img src="docs/nursearm.gif" alt="The robot arm sorting a green and a black pill into two cups" width="480">
+
+*A recorded demonstration from our [training dataset](https://huggingface.co/datasets/Laniakea2002/two_pills_cups), at 2x speed.*
+
 NurseArm connects an SO-101 robot arm to a browser interface and an LLM agent. The
 agent discovers a bounded set of MCP tools, selects a configured skill, executes it,
 and reports the structured result.
