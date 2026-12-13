@@ -425,8 +425,8 @@ reads **Demo**.
 ### Follow A Patient's Calendar From A Caregiver's Machine
 
 NurseArm reads **one** calendar: the one named in `config/calendar.yaml` → `calendar_id`,
-through whichever Google account ran `nursearm-calendar-auth` on the host. `calendar_id`
-ships set to the patient's address (`simoutili@gmail.com`) so the robot follows the
+through whichever Google account ran `nursearm-calendar-auth` on the host. Set
+`calendar_id` to the patient's address (for example `patient@example.com`) so the robot follows the
 patient's schedule no matter who runs it. To let a caregiver's machine read the patient's
 calendar **without sharing the patient's login**:
 
@@ -437,8 +437,8 @@ calendar **without sharing the patient's login**:
 2. **Caregiver** accepts the share (email link or it appears under "Other calendars").
 3. On the caregiver's machine, the caregiver runs `nursearm-calendar-auth` with **their
    own** Google account.
-4. Confirm `config/calendar.yaml` has `calendar_id: simoutili@gmail.com` (the patient's
-   address — already set). Restart `nursearm-serve`.
+4. Set `calendar_id` in `config/calendar.yaml` to the patient's address. Restart
+   `nursearm-serve`.
 
 The robot now fires pills from the patient's shared calendar; the caregiver never handles
 the patient's credentials. (Alternatively, run `nursearm-calendar-auth` signed in as the
